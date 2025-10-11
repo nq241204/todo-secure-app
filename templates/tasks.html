@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Todo App - Tasks</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Danh sách Task ({{ user }})</h2>
+    <form method="POST">
+        <input name="title" placeholder="Tiêu đề task" required>
+        <textarea name="description" placeholder="Mô tả"></textarea>
+        <button type="submit">Thêm Task</button>
+    </form>
+    <a href="/logout">Đăng xuất</a>
+    <h3>Tasks</h3>
+    {% for task in tasks %}
+        <p>{{ task['title'] | safe }}: {{ task['description'] | safe }}</p>  <!-- Vulnerable XSS -->
+    {% endfor %}
+</body>
+</html>
