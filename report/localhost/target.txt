@@ -1,0 +1,3 @@
+http://localhost:5000/login (POST)  # C:\Users\PC\AppData\Local\Programs\Python\Python313\Scripts\sqlmap -u http://localhost:5000/login --forms --batch --output-dir=report
+
+username=lCBs&password=rlKe
