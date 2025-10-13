@@ -10,9 +10,10 @@
         <p style="color:red">{{ error }}</p>
     {% endif %}
     <form method="POST">
-        <input name="username" placeholder="Tên đăng nhập" required>
-        <input name="password" type="password" placeholder="Mật khẩu" required>
-        <button type="submit">Đăng nhập</button>
-    </form>
+    {{ form.hidden_tag() }} <!-- CSRF token -->
+    <div>{{ form.username.label }} {{ form.username() }}</div>
+    <div>{{ form.password.label }} {{ form.password() }}</div>
+    <button type="submit">Login</button>
+</form>
 </body>
 </html>

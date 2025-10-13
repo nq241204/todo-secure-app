@@ -1,8 +1,20 @@
 from flask import Flask, request, session, redirect, url_for, render_template
+from flask_wtf import FlaskForm, CSRFProtect
+from wtforms import StringField, PasswordField, TextAreaField
 import sqlite3
 
 app = Flask(__name__)
-app.secret_key = 'supersecretkey'  # For session
+app.secret_key = 'supersecretkey'  # Must be secure in production
+csrf = CSRFProtect(app)  # Enable CSRF protection
+
+# Define forms with CSRF
+class LoginForm(FlaskForm):
+    username = StringField('Username')
+    password = PasswordField('Password')
+
+class TaskForm(FlaskForm):
+    title = StringField('Title')
+    description = TextAreaField('Description')
 
 def get_db():
     conn = sqlite3.connect('todo.db')
@@ -29,32 +41,33 @@ def index():
 
 @app.route('/login', methods=['GET', 'POST'])
 def login():
-    if request.method == 'POST':
-        username = request.form['username']
-        password = request.form['password']
-        # Vulnerable SQLi
+    form = LoginForm()
+    if form.validate_on_submit():  # CSRF checked here
+        username = form.username.data
+        password = form.password.data
         conn = get_db()
-        cursor = conn.execute(f"SELECT * FROM users WHERE username='{username}' AND password='{password}'")  # SQLi!
+        cursor = conn.execute("SELECT * FROM users WHERE username = ? AND password = ?", (username, password))
         user = cursor.fetchone()
         if user:
             session['user'] = username
             session['role'] = user['role']
             return redirect(url_for('tasks'))
-        return render_template('login.html', error="Đăng nhập thất bại!")
-    return render_template('login.html', error=None)
+        return render_template('login.html', form=form, error="Đăng nhập thất bại!")
+    return render_template('login.html', form=form, error=None)
 
 @app.route('/tasks', methods=['GET', 'POST'])
 def tasks():
-    if 'user' not in session: return redirect(url_for('login'))
+    if 'user' not in session:
+        return redirect(url_for('login'))
+    form = TaskForm()
     conn = get_db()
-    if request.method == 'POST':
-        title = request.form['title']  # No validation (XSS)
-        description = request.form['description']
-        # Vulnerable SQLi
-        conn.execute(f"INSERT INTO tasks (user_id, title, description) VALUES (1, '{title}', '{description}')")
+    if form.validate_on_submit():  # CSRF checked here
+        title = form.title.data
+        description = form.description.data
+        conn.execute("INSERT INTO tasks (user_id, title, description) VALUES (?, ?, ?)", (1, title, description))
         conn.commit()
     tasks = conn.execute("SELECT * FROM tasks WHERE user_id=1").fetchall()
-    return render_template('tasks.html', tasks=tasks, user=session['user'])
+    return render_template('tasks.html', form=form, tasks=tasks, user=session['user'])
 
 @app.route('/logout')
 def logout():

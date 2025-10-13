@@ -5,16 +5,17 @@
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
-    <h2>Danh sách Task ({{ user }})</h2>
-    <form method="POST">
-        <input name="title" placeholder="Tiêu đề task" required>
-        <textarea name="description" placeholder="Mô tả"></textarea>
-        <button type="submit">Thêm Task</button>
-    </form>
-    <a href="/logout">Đăng xuất</a>
-    <h3>Tasks</h3>
-    {% for task in tasks %}
-        <p>{{ task['title'] | safe }}: {{ task['description'] | safe }}</p>  <!-- Vulnerable XSS -->
-    {% endfor %}
+    <h2>Welcome, {{ user }}!</h2>
+<form method="POST">
+    {{ form.hidden_tag() }} <!-- CSRF token -->
+    <div>{{ form.title.label }} {{ form.title() }}</div>
+    <div>{{ form.description.label }} {{ form.description() }}</div>
+    <button type="submit">Add Task</button>
+</form>
+<ul>
+  {% for task in tasks %}
+    <li>{{ task['title'] }}: {{ task['description'] }}</li>
+  {% endfor %}
+</ul>
 </body>
 </html>
