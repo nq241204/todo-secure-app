@@ -1,0 +1,65 @@
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 725-698-322
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 725-698-322
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:02] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:03] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:03] "GET /static/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:__main__:Blocked suspicious input: ' OR 1=1 --
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:09] "[31m[1mPOST /login HTTP/1.1[0m" 403 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:09] code 400, message Bad request version ('localhost\x00')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:09] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03Í\x91/z\x80rð-\x02\\\x0f7?\x98ÀKéË2Æ¸ýÂÄÿëaýI[è¤ °ûp¯êúïÆTîx#\x092'Å¢Óê\x12¦}e\x8fJ\\ 3ølq;\x00 ºº\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥ªª\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00\x12\x00\x00\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00-\x00\x02\x01\x01ÿ\x01\x00\x01\x00\x00#\x00\x00DÍ\x00\x05\x00\x03\x02h2\x00\x0b\x00\x02\x01\x00\x00+\x00\x07\x06ÊÊ\x03\x04\x03\x03\x00\x05\x00\x05\x01\x00\x00\x00\x00þ\x0d\x01\x1a\x00\x00\x01\x00\x01ï\x00 ¯Ô ç>`Ã\x89\x16\x11Û6ü¬!)\x84¸íå\x91Hg©w\x81-T\x8caÁF\x00ð,ê0\x91DÇÖ\x8cÉ:Rt\x86\x1bÏB\x17kbÙóó>6\x88\x1e¬¶;Y¢\x0d2D\x19d½\x99ç³\x1c¬W\x13m\x0dÏº\x90\x92\x0eÙ¦5¡Í-1\x93©aÑU¸\x1c´w¤ü¾\x1b_\x08Åa2Å[Óæ²\x8cd)\x08dL\x18£\x1e§¤\x95ª)gèÔ\x99\x8frÏjiáó\x0f¥®E½|þËì) ã¹\x09Âg\x09yðWÆiïöâ\x1f\x1dh9¸\x9dµÅã+N\x0dÃJE\x19`]¼R\x84ë§%Ñ¡^\x9fÃ\x03ß\x853ïë$º\x16\x8b_\x0f\\ÞÖ\x12¼|×\x90r*TàûB¡é.]ÑÉDxLN.SÔ3\x89\x95¦Fòúæ\x88§5\x80¡`~o\x8bç&×\x81\x1fß§h\x85xf|:LíF6Vn^\x9cÞËg\x00\x00\x00\x0e\x00\x0c\x00\x00\x09localhost\x00[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:09] code 400, message Bad request version ("\x1aò2èOþ¦IJi'\x849¯0\x00\x8c1PHó0")
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:09] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03.(\x1cEæG\x84b#\x9cÙ\x14\x10Z\x8d1\x08N¨Ú\x00+ÑÏ}\x11\x9f\x8bÂö ó \x1aò2èOþ¦IJi'\x849¯0\x00\x8c1PHó0[0m" 400 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:16] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:28] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:28] "GET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:29] "GET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:29] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=RbnXVbOXxsw6NWizB5CM HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:06:29] "GET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:07:32] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:07:32] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:07:32] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:07:32] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=RbnXVbOXxsw6NWizB5CM HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:07:40] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:07:40] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:07:40] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:07:41] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=RbnXVbOXxsw6NWizB5CM HTTP/1.1[0m" 304 -
+INFO:werkzeug: * Detected change in 'C:\\Todo-App\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 725-698-322
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:12:10] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:12:10] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:12:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:12:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:12:26] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:12:27] "GET /tasks HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:12:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:__main__:Blocked suspicious input: <script>alert('XSS')</script>
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:13:05] "[31m[1mPOST /tasks HTTP/1.1[0m" 403 -
