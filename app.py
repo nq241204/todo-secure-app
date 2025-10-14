@@ -1,9 +1,10 @@
-from flask import Flask, request, session, redirect, url_for, render_template
+from flask import Flask, request, session, redirect, url_for, render_template, flash
 from flask_wtf import FlaskForm, CSRFProtect
-from wtforms import StringField, PasswordField, TextAreaField
+from wtforms import StringField, PasswordField, TextAreaField, ValidationError
+from wtforms.validators import DataRequired, Length, EqualTo
 import sqlite3
 import bcrypt
-import re  # Sử dụng regex để mô phỏng WAF
+import re
 import logging
 
 # Cấu hình logging
@@ -11,19 +12,31 @@ logging.basicConfig(level=logging.INFO, filename='app.log')
 logger = logging.getLogger(__name__)
 
 app = Flask(__name__)
-app.secret_key = 'supersecretkey'  # Must be secure in production
-csrf = CSRFProtect(app)  # Enable CSRF protection
+app.secret_key = 'supersecretkey'
+csrf = CSRFProtect(app)
 
-# Define forms with CSRF
+# Forms
 class LoginForm(FlaskForm):
-    username = StringField('Username')
-    password = PasswordField('Password')
+    username = StringField('Username', validators=[DataRequired(), Length(min=3, max=20)])
+    password = PasswordField('Password', validators=[DataRequired(), Length(min=6)])
+
+class RegisterForm(FlaskForm):
+    username = StringField('Username', validators=[DataRequired(), Length(min=3, max=20)])
+    email = StringField('Email', validators=[DataRequired()])
+    password = PasswordField('Password', validators=[DataRequired(), Length(min=6)])
+    confirm_password = PasswordField('Confirm Password', validators=[DataRequired(), EqualTo('password')])
+
+    def validate_username(self, username):
+        conn = get_db()
+        cursor = conn.execute("SELECT id FROM users WHERE username = ?", (username.data,))
+        if cursor.fetchone():
+            raise ValidationError('Username already exists.')
 
 class TaskForm(FlaskForm):
-    title = StringField('Title')
-    description = TextAreaField('Description')
+    title = StringField('Title', validators=[DataRequired(), Length(max=100)])
+    description = TextAreaField('Description', validators=[Length(max=500)])
 
-# Hàm kiểm tra input (mô phỏng WAF)
+# Hàm kiểm tra input (WAF mô phỏng)
 def check_input(data):
     sql_patterns = r"(' OR 1=1 --|union select|drop table)"
     xss_patterns = r"<script>.*</script>"
@@ -37,59 +50,77 @@ def get_db():
     conn.row_factory = sqlite3.Row
     return conn
 
-# Hash password khi tạo hoặc cập nhật users
+# Khởi tạo database
 def init_db():
     with get_db() as conn:
         conn.execute('''CREATE TABLE IF NOT EXISTS users (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
-            username TEXT UNIQUE,
-            password TEXT,
-            role TEXT)''')
+            username TEXT UNIQUE NOT NULL,
+            email TEXT UNIQUE NOT NULL,
+            password TEXT NOT NULL,
+            role TEXT DEFAULT 'user')''')
         conn.execute('''CREATE TABLE IF NOT EXISTS tasks (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             user_id INTEGER,
-            title TEXT,
-            description TEXT)''')
+            title TEXT NOT NULL,
+            description TEXT,
+            created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)''')
+        # Thêm users mặc định nếu chưa có
         cursor = conn.execute("SELECT COUNT(*) FROM users")
-        if cursor.fetchone()[0] == 0:  # Nếu chưa có user
-            conn.execute("INSERT INTO users (username, password, role) VALUES (?, ?, ?)", 
-                        ('test', bcrypt.hashpw('test123'.encode('utf-8'), bcrypt.gensalt()), 'user'))
-            conn.execute("INSERT INTO users (username, password, role) VALUES (?, ?, ?)", 
-                        ('admin', bcrypt.hashpw('admin123'.encode('utf-8'), bcrypt.gensalt()), 'admin'))
-        else:
-            cursor = conn.execute("SELECT username, password FROM users")
-            users = cursor.fetchall()
-            for user in users:
-                password_str = user['password'].decode('utf-8') if isinstance(user['password'], bytes) else user['password']
-                if not password_str.startswith('$2b$'):  # Nếu chưa hash
-                    hashed = bcrypt.hashpw(user['password'].encode('utf-8'), bcrypt.gensalt())
-                    conn.execute("UPDATE users SET password = ? WHERE username = ?", (hashed, user['username']))
+        if cursor.fetchone()[0] == 0:
+            conn.execute("INSERT INTO users (username, email, password, role) VALUES (?, ?, ?, ?)", 
+                        ('test', 'test@example.com', bcrypt.hashpw('test123'.encode('utf-8'), bcrypt.gensalt()), 'user'))
+            conn.execute("INSERT INTO users (username, email, password, role) VALUES (?, ?, ?, ?)", 
+                        ('admin', 'admin@example.com', bcrypt.hashpw('admin123'.encode('utf-8'), bcrypt.gensalt()), 'admin'))
         conn.commit()
 
 init_db()
 
 @app.route('/')
 def index():
-    return redirect(url_for('login'))
+    return render_template('index.html')
+
+@app.route('/register', methods=['GET', 'POST'])
+def register():
+    form = RegisterForm()
+    if form.validate_on_submit():
+        if not check_input(form.username.data) or not check_input(form.email.data) or not check_input(form.password.data):
+            flash('Input contains suspicious content!', 'error')
+            return render_template('register.html', form=form)
+        try:
+            hashed_password = bcrypt.hashpw(form.password.data.encode('utf-8'), bcrypt.gensalt())
+            conn = get_db()
+            conn.execute("INSERT INTO users (username, email, password, role) VALUES (?, ?, ?, ?)", 
+                        (form.username.data, form.email.data, hashed_password, 'user'))
+            conn.commit()
+            conn.close()
+            flash('Registration successful! Please login.', 'success')
+            return redirect(url_for('login'))
+        except sqlite3.IntegrityError:
+            flash('Username or email already exists!', 'error')
+            return render_template('register.html', form=form)
+    return render_template('register.html', form=form)
 
 @app.route('/login', methods=['GET', 'POST'])
 def login():
     form = LoginForm()
-    if form.validate_on_submit():  # CSRF checked here
+    if form.validate_on_submit():
+        if not check_input(form.username.data):
+            flash('Input contains suspicious content!', 'error')
+            return render_template('login.html', form=form)
         username = form.username.data
-        password = form.password.data.encode('utf-8')  # Đảm bảo password từ form là bytes
-        # Kiểm tra input bằng WAF mô phỏng
-        if not check_input(username) or not check_input(password.decode('utf-8')):
-            return "Request blocked by WAF! Suspicious input detected.", 403
+        password = form.password.data.encode('utf-8')
         conn = get_db()
         cursor = conn.execute("SELECT * FROM users WHERE username = ?", (username,))
         user = cursor.fetchone()
-        if user and bcrypt.checkpw(password, user['password']):  # Sử dụng user['password'] trực tiếp (bytes)
+        if user and bcrypt.checkpw(password, user['password']):
             session['user'] = username
             session['role'] = user['role']
+            flash('Login successful!', 'success')
             return redirect(url_for('tasks'))
-        return render_template('login.html', form=form, error="Đăng nhập thất bại!")
-    return render_template('login.html', form=form, error=None)
+        flash('Invalid username or password!', 'error')
+        return render_template('login.html', form=form)
+    return render_template('login.html', form=form)
 
 @app.route('/tasks', methods=['GET', 'POST'])
 def tasks():
@@ -97,20 +128,22 @@ def tasks():
         return redirect(url_for('login'))
     form = TaskForm()
     conn = get_db()
-    if form.validate_on_submit():  # CSRF checked here
+    if form.validate_on_submit():
+        if not check_input(form.title.data) or not check_input(form.description.data):
+            flash('Input contains suspicious content!', 'error')
+            return render_template('tasks.html', form=form, tasks=tasks, user=session['user'])
         title = form.title.data
         description = form.description.data
-        # Kiểm tra input bằng WAF mô phỏng
-        if not check_input(title) or not check_input(description):
-            return "Request blocked by WAF! Suspicious input detected.", 403
         conn.execute("INSERT INTO tasks (user_id, title, description) VALUES (?, ?, ?)", (1, title, description))
         conn.commit()
-    tasks = conn.execute("SELECT * FROM tasks WHERE user_id=1").fetchall()
+        flash('Task added successfully!', 'success')
+    tasks = conn.execute("SELECT * FROM tasks WHERE user_id=1 ORDER BY created_at DESC").fetchall()
     return render_template('tasks.html', form=form, tasks=tasks, user=session['user'])
 
 @app.route('/logout')
 def logout():
     session.clear()
+    flash('Logged out successfully!', 'success')
     return redirect(url_for('login'))
 
 if __name__ == '__main__':

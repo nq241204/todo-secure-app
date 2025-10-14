@@ -63,3 +63,112 @@ INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:12:27] "GET /tasks HTTP/1.1" 200 -
 INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:12:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
 INFO:__main__:Blocked suspicious input: <script>alert('XSS')</script>
 INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:13:05] "[31m[1mPOST /tasks HTTP/1.1[0m" 403 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 725-698-322
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] code 400, message Bad request version ('¯f0°\x80\x0e¼')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03¯\x8bä0&\x13¨]\x8fßhäDIº×þ\x1co\x03\x81£kà\x03\x00ì\x1fP÷ÊÜ ¹\x9c\x0c\x9e°ï\x0eÅ/\x9fIß°è\x9c\x9beÁ\x88\x1e,Ý°\x8d¿±\x11Wáv9K\x00 \x9a\x9a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85êê\x00\x00DÍ\x00\x05\x00\x03\x02h2\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00-\x00\x02\x01\x01\x00\x0b\x00\x02\x01\x00ÿ\x01\x00\x01\x00\x00\x12\x00\x00\x003\x04ï\x04í::\x00\x01\x00\x11ì\x04À¥l\x12\x83\x0ccn|?Î\x112P¨\x86Ú\x0b\x96­è\x1cç¤>MaÏÙêZÉ\x9a<\x98¤\x0b9ª\x07¦\x97M0ãIÆ4\x157S±\x1fÂ>Óú;Â\x137iå\x82\x163\x81à\x98Tí\x95S\x08b¸\x95ÕvBÕÂ\x83{ ¯f0°\x80\x0e¼[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] code 400, message Bad request version ("\x1a\x1a\x00\x00\x003\x04ï\x04ízz\x00\x01\x00\x11ì\x04Àñô\x83\x82<*\x16\x97Â?òÏ\x80\x83-\x18Ám\x8cW¨Ö'Y\x95à#Óywh")
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03kýá\x9c\x96w\x16w\x1dh\x09¥-îJÒ\x89\x1fÙ\x08Y÷\x8d\x9a]\x1dª£÷\x131d íîfN\x05,4îé¸\x1a°HuL\x98Ã\x9a¡\x90\x93BÑdV\x9arµ>\x89x\x97\x00 ÊÊ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85\x1a\x1a\x00\x00\x003\x04ï\x04ízz\x00\x01\x00\x11ì\x04Àñô\x83\x82<*\x16\x97Â?òÏ\x80\x83-\x18Ám\x8cW¨Ö'Y\x95à#Óywh[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] code 400, message Bad request version ('\x1a1öà\x00')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03S6*sü\x10è\x08\x8d\x1b\x8cáÄnjÆ"§ççP4ÙîK\x99ôîp%WÀ \x8b£ë\x05y²8¥/ªê¯\x8bXãLøÌ¼ñ¥§\x9b¬º©¯ \x1a1öà\x00 [0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] code 400, message Bad request version ('iÁá/\x04K\x10\x9eÊ#,ºª_k\x8dæT\x16Õs©£')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03\x973C¨\x9cKâcsÇ½\x93âqã2\x02\x08#\x16îZ\x9aã\\3'(ò3Je ß°wÎ\x0b\x00@\x9a×Tº«p\x9eÝeådÆù]\x1cz\x9c¶¢»\x8d¥\x81Ï\x19\x00 \x1a\x1a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85ÚÚ\x00\x00\x00#\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x003\x04ï\x04íJJ\x00\x01\x00\x11ì\x04ÀÂF\x82ù;\x1d\x194\x02^Ú\x19eê\x92Ï×>Z¦01T\x1f\x94\x98¹)é\x8aþ§t\x03\x88Îô3¾Ö¸®¢\x02¥\x91â¦¯\x81BT\x80\x82,<\x98ô\x16:i;s¿Ák\x11ö\\\x06WBX°©Ñö\x82\x7fÒ\x99õ·1SË\x03+¥\x09å¨Uù\x87|\x03·ÍPVÇWà\x88\x89 \x85ù|¶\x80u\x9eïÐ³\x91`Âáì\x80ú\x95\x8dfÓ\x06\x0b©0-\x95"t\x1bH2ÇÈä+\x9d\x1bz$\x01ð\x1fvüÄ\x81Ù °øE¥\x93\x82\x9d\x04\x1bo\x81«P\x02\x1cs\x8b\x1dqû\x82õ\x10-Õ¥a'6d(³ÄµK·²ü\x81&\x98Á¨gÈ \x0ciÁá/\x04K\x10\x9eÊ#,ºª_k\x8dæT\x16Õs©£[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] code 400, message Bad request version ('æÝøM8\x11Y¹~È\x01ï²/')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03\x83}G(Á·0tà»\x83¯¢Ö\\×p·c"\x13þQ\x1cWã\x16t\x8c?Ì_ ]%ÔÉíÒh\x14æ\x19\x1eKw\x0dæÝøM8\x11Y¹~È\x01ï²/[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] code 400, message Bad request version ('\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:27] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03q\x0c\x13×\x1aÐ÷\x975JX\x93Kì\\wÊ´Í'\x03\x82(EûñõX¤²(\x9b ¥Îìêi¶¾-\x8bZ\x84ü\x1c;@ª\x89Ä\x9eDÔË~.Û×\x8b\x0dÈ;a~\x00 ªª\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85ÊÊ\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00-\x00\x02\x01\x01\x00+\x00\x07\x06êê\x03\x04\x03\x03\x00\x00\x00\x0e\x00\x0c\x00\x00\x09localhost\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:31] code 400, message Bad request version ('\x06')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:31] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03;ç¸§ÿZ\x1d\x91ñPµý<\x11ì9\x90àÍ61e\x09|m·¡q\x1d\x06[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:31] code 400, message Bad request version ('\x99©â\x1a')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:31] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03~(\x89\x17¶·¡f©ò\x9a\x96¤Ø Á\x91\x85\x80är\x90Y\x1e\x82¯î\x0fì@ê+ \x02\x07\x81Q\x97^\x9b²À\x16üé×­X\x8e<\x9d}è³É0v\x8fn\x84G9¡-Ñ\x00 ZZ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06Eªª\x00\x00þ\x0d\x00º\x00\x00\x01\x00\x01<\x00 \x99©â\x1a[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:32] code 400, message Bad request version ('\x00\x02\x01\x00\x00\x1b\x00\x03\x02\x00\x02\x00\x12\x00\x00\x00')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:32] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03\x820²Û¢Z¬à\x00àÿ\x9bv\x9b¥îÇ5eD]§ÃWê8èTÓu)\x16 \x13\x03×u;ù6íIÝÅðß\x15VjL-Î5;&.ß\x10\x87j3ÙÖ\x07\x82\x00 ÊÊ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06eZZ\x00\x00\x00\x0b\x00\x02\x01\x00\x00\x1b\x00\x03\x02\x00\x02\x00\x12\x00\x00\x00[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:32] code 400, message Bad request version ('¬Ç¦\x97c\x1b&Yr\x92\x89Sr\x00\x88')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:32] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x033\x1b\x07Á\x1fç\x0c\x84\x97ú®éw\x0cÆ\x9fo¨¤iöc\x18Õz=\x10Üä\x0d(^ ±¤\x80S\x023åýV\x9e\x8fù¹Ï}RÊ\x00[ô+dwA°0î\x97ú\x97Æ^\x00 ::\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06E\x1a\x1a\x00\x00\x00#\x00\x00\x00\x12\x00\x00\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00\x05\x00\x05\x01\x00\x00\x00\x00\x003\x04ï\x04íÚÚ\x00\x01\x00\x11ì\x04Àñóµ×ä%,\x08Y ggCËs\x90\x80\x97Ïð!, xÖPkWz\x9f\x85F\x8cL\x98M0ùn=Ð\x9fàq\x16!ø\x90â´¶Ã"&D\x9b\x8e5(url\x13#ðy\\\x87mÙ\x00ÃxÃ1v\x89Ï\x9bI\x133ä0\x9c|*»Æ$\x1c\x15_Ê\x1c¡\x19£\x0c%»\x99v4°\x92`\x1b\x9breÀ\x08\x16àç\x9a \x82ÃôÉªD\x87Më\x13ª37\x06\x9d\x1c1Ð\x80b_,Ä·V7\x16\x88\x13÷k´\x0f»mÎJ8Ø\x83\x06>\x11²\x1b\x04\x00\x0bâk\x96ì1Ö`X\x83z\x11=\\dõ\x90{Aü\x8aU£±9\x03\x02&\x88}ë\x94y\x94\x9bh|htÇ\x05<;l\x0do\x03\x16\x88\x99V\x86¸(Ùi\x9dGS\x0csr\x8b\x13k\x05\x1ci\x99¥»bY\\B\x93fqÝD9êcA<\x01Ïíwy¯ö\x11\x1cá\x1d(Ø\x1aáf`1\x13Ã¸±Îñð¨c ¸£fcçú 5w-0ò\x9fî+¾æh\x8e+\x85wm%Ë\x06)\\9ºt|¤\x8e{Pj^ö'|ãÅ½(\x7fGçq\x8a\x8a\x04½\x13\x90²h\x17%\x90\x19|óARQ~\x94\x947\x85G`ÇwFm\x88\x0c[DÈ\x8ag«Ë\x879\x04;½\x98ñ\x8f4±f¢,Y\x99\x89\x8d\x88CRàP\x09q·\x84\x0fWÉ\x8a\x9b´sZS\x84¦\x0bN\x82\x96Á§*6\x8bJQ%­\x00ÉÍ\x87`hÃ\x17§U©\x1a9Âj;ö~8øZTÌh!ë\x14üe}`Æ\x8b\x0b¼\x1b]{©²ì\x89/ðS¿:#p\x9a\x8fº\x05\x06V\x86We\x17º@\x14Í¥L\x0b-\x1ac7R\x19\x09¬Ç¦\x97c\x1b&Yr\x92\x89Sr\x00\x88\x0b[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:32] code 400, message Bad request version ('\x99ZlÚíg\x82ÿaÜR_v£')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:32] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03ß¾¨ü*Ò\x8e\x1fáéâ³\x02Q+\x1bNò\x9f^Ø½\x85ó/ö£2a½5p \x99ZlÚíg\x82ÿaÜR_v£[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:32] code 400, message Bad request version ('5Æ§Îß\x9e[Oø[\x05í[\x07\x0f\x81')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:32] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03\x9f\x0f\x086\x1aEIr p\x88\x1eÍPµê\x01BÔA\\ÚÌ\x91°¨í\x80Ã\x0dðC \x1f5Æ§Îß\x9e[Oø[\x05í[\x07\x0f\x81[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:38] code 400, message Bad request version ('JJ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06e\x9a\x9a\x00\x00\x00')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:38] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03\x93q¶\x94Ckùõ\x19Õ\x81|sGÿ\x8e#¨\x0dï<P(\x05\x9fN\x1ddq+\x861 Â\x06\x8d\x9a\x138¾¦±\x1dó\x07î*Ò\x85ç*¦\x9eÇÔÝ¦=\x14Iæª\x14`\x9c\x00 JJ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06e\x9a\x9a\x00\x00\x00[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:38] code 400, message Bad request version ('Í¨Û½')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:38] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03ô4<\x0dâPÚ\x9eè\x04»©êûÈÕÿÇ\x19\x0eÀ\x0b\x95ÛQÁ`\x15\x9eö4\x02 >8>|\x01À\x90´ü?¿\x89\x95Ò!&E_7©d¨0\x06\x1b \x94C\x7f!\x00¹\x00 ::\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85::\x00\x00\x00\x12\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x00#\x00\x00DÍ\x00\x05\x00\x03\x02h2þ\x0d\x00ú\x00\x00\x01\x00\x01<\x00 zd\x84ÆÑð£\x9aÄGþ\x1d"j©'µ\x99\x00\x8a\x91\x19Ç_Y\x05\x08\x84_(É\x0f\x00Ðûµ¿ V\x90Ì£÷9n¯ìÖ\x9f\x98l\x88\x01ivGt\x8c¢J-c\x196J9(dà\x93âNûô\x14\x9e\x91\x0c\x99Y\x82è\\v`ÐN÷í¿ò\x81a¹o\x92\x02Þxõ-×\x8bØî\x1d\x81®(Ãâ\x06\x8aãC\x0cÍ¨Û½[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:39] code 400, message Bad request version ('JJ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥ºº\x00\x00\x00')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:39] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03\x0fº\x1erôÁÈU³ND~°ÔÊ`Æp;0ò,c"¬çËbö.*\x93 ´\x0dþ\x96\x83±ù\x88 È-¡çqµ,\x1a'Ç\x0b\x17æÜPª»iVS\x08Ø\x14\x00 JJ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥ºº\x00\x00\x00[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:39] code 400, message Bad request syntax ('\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03\xad\xa0')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:39] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03­ [0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:39] code 400, message Bad request syntax ('\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03¨u`\x97ç%FkMZ40x\x02\x99IïïY\x87eD\x0b')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:39] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03¨u`\x97ç%FkMZ40x\x02\x99IïïY\x87eD\x0b[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:39] code 400, message Bad request version ('öÊ¢ÐV\x02å¸n<Ð\x9e$,h\x13`\x1a±(\x03Á*')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:31:39] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03Tûh\x98ÏìÜ^;_2\x0erý\x81­:)\x1b\x9e°?\x9dÛ/t¬brlHC &¦MÒ|û\x04ÆCY\x14\x01\x08\x9f×Ô%ééáµ¸W\x8b¯ñã\x17ËIyí\x00 ÚÚ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06E\x1a\x1a\x00\x00\x003\x04ï\x04íªª\x00\x01\x00\x11ì\x04À\\ç®Gæ/ª\x08?Â7y\x04áÄ²´M}\x08#ûÀ\x02UwÊê÷XL¹4(\x93'¢c\x0e»\x9aÎ4ÑL!À\x06v\x07\x0b¿D|¬».\x10\x93\x89a÷\x0cB\x9b\x87©Vq\x00d\x00ÂjFmÉ\x041\x98|g\x01\x98P±\x90§ÃB%|ÅtÛ¹\x9f+\x09À\\O#\x04ÇÁLMf\x8cOs IUv­Si\x02OâZ\x83HIÙ#±v\x00,G\x89Sf@\x06\x0c\x15ÇÎ\x8a\x83\x91f/¹H\x1b:"dDÖB\x19:^\x1cH\x8cÁÜ\x85\x82¹Gn`\x8d\x94TzùðÇÐ\x99\x1d\\`"¨Â\x16\x83ø6ºF´\x12pÉyÓÍ½×¿\x17\x10_)\x8czr"\x0eP×P\x98\x01®àó?ª\x15ÃÇë?½T¼¥¢.Î\x80\x8dëEL\x81²\x80³Á¤¿Ã\x83\x92¡\x1eiå êi\x8c;K\x1b\x84Ü³m\x8a³\x01k¤ÁbOM\x9czAd)\x85LÏqÁcmE²\x13¦\x9d#1¸<Ø\x92·¬·]FI\x8c\x16G\x1a[4\x92cTN£»\x18È\x0dÝ¶a\x1a\x90\x88\x87Ê\x1c®E<`µw\x92e»Ì\x12\x15ì*\x95\x19 ËR¨Ï\x9d5[ýGºUÈQ\x1a5-V"»PUXf \x8d\x10 \x0böÊ¢ÐV\x02å¸n<Ð\x9e$,h\x13`\x1a±(\x03Á*[0m" 400 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:32:03] "[32mGET / HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:32:03] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:32:04] "GET /static/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:32:04] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:32:17] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:32:17] "[35m[1mGET /tasks HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:32:18] "GET /tasks?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:32:18] "GET /tasks?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:32:18] "GET /tasks?__debugger__=yes&cmd=resource&f=console.png&s=4rIrkjmEoIPdLH0SeyTJ HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:32:18] "GET /tasks?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 725-698-322
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:20] code 400, message Bad request version ('Í«qó#A\x89N')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:20] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03ì3nKUüÇ\x8bÀÕ4\x8b[%\x1a¤\x9eàñÜ4ûÁV\x1cí\x93\x1a\x93+ÂA \x8eQìï\x15Û+\x0f0\x8b[g\x967\x19Í¥\x0cÍ«qó#A\x89N[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:20] code 400, message Bad request version ('\x95')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:20] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03T»\x98ú\x82Ãåø$\x85Ø\x19a!\x84\x8bÍÈ\x9aQ/\x85\x95[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:20] code 400, message Bad request version ('**\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06E\x8a\x8a\x00\x00DÍ\x00\x05\x00\x03\x02h2\x00')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:20] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03Í=\x05nxÞÔ\\ÁkQÑê\x12\x94§\x84®ªá²â÷\x92ë"}M4Ý\x865 MÔ)\x80æ\x1fUhKþ\x05yß¡a{Ò\x18ì\x15\x14\x9fùs\x9f=ßWÇá:4\x00 **\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06E\x8a\x8a\x00\x00DÍ\x00\x05\x00\x03\x02h2\x00[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:20] code 400, message Bad request version ('=.É¶y{\x8dMk+©«¬»éº:{]½\x04É~H\\pÉajå\\Í\\?Á\x10W5\x84')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:20] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03l(ØºnCg\x94\x87\x1d\x19wlÛü¸Gñ¤eùØ[úú\x96\x9eÇúá\x0d½ \x04U\x07l¼½tåä\x9c\x19Øß¶µ\x89\x9aì\x89\x9aÕ3º©\x02\x9d¥â|ß\x89\x98\x00 ZZ\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥ªª\x00\x00\x00+\x00\x07\x06úú\x03\x04\x03\x03\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x003\x04ï\x04íúú\x00\x01\x00\x11ì\x04ÀÕ#\x0dEò|Æ\x14^ÊÀ\x12-\x1c¸{¨\x16ò\x8b"cRÂ\x02´Ær[\x1dªå¨\x1cª¬]G/¡©W§H=~òS\x8a\x96+-l1¶´=P·|©J*ÒÑ=\x1bP\x9cW\x0c¢"U\x96\x10a\x97\x0ej¢GFsÑÖ*tÐ~\x8a%\x99'Æ\x05X\x19j\x1e\x97&òs6Â\x0c=.É¶y{\x8dMk+©«¬»éº:{]½\x04É~H\\pÉajå\\Í\\?Á\x10W5\x84[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:20] code 400, message Bad request syntax ('\x16\x03\x01\x06²\x01\x00\x06®\x03\x03÷ôFñ¶')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:20] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03÷ôFñ¶[0m" 400 -
+ERROR:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:21] code 400, message Bad request version ('³µ\x19Á3\x87\x92\x08\x88a_@±bÕ\x13ÀãQ\x12(ug¬3&\x02z[5ÜË\x9aV8ª«\x9e4\x87RE\x91\x01j\x05q"\x01eÛáp±dn"Êv3\x98´¶Õ\x0f×\x80©4°Mè\x8c\x07[\x01¸é\x93|Ø\x86k¦yA,¡,Ö:\x810F\x8el\x97\x9a\x9dÙ¹:%¹¿C7\x93\x11x\x8e')
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:21] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03·:÷\x1eu\x0dtkº°\x0c=}\x90+¼Î¹Ì<!¿WM!\x9fF¸hG\x19l m\x94Ð[\x9b¡pïç0¥\x90®2¹\x13Ó\x88­;\x97\x06\x15=\x7f|\x1d;\x92ºüâ\x00 jj\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥\x8a\x8a\x00\x00DÍ\x00\x05\x00\x03\x02h2\x003\x04ï\x04íºº\x00\x01\x00\x11ì\x04Àº\x04¡\x83\x11@B\x07,Oc\x845\x91xd¹.7\x10Y\x06«\x06u0n*¬DÔA\x1að¡,¢T¥ê\x09;Zâ_j\x15ËZÀz\x89y¤Þ\x03v\x84\x18`v\x96°\x9e\x08¶l\x8clkV±´w~ÿÖ2.Q\x0eÔ³Á£ó¸H¶3ÖÒ.\x14¥¹ø\x96\\XØQ\x87Ñ\x16¦DV\x12\x06\x13H,d\x0b).\x8c;\x7fE\x07Ì@c\x96\\z§\x85Ë¢\x07B\x0c:`\x9d\x02ÌuÏe\x9a±3>\x80F\x8a1w\x0b?Ä\x9b\x09³µ\x19Á3\x87\x92\x08\x88a_@±bÕ\x13ÀãQ\x12(ug¬3&\x02z[5ÜË\x9aV8ª«\x9e4\x87RE\x91\x01j\x05q"\x01eÛáp±dn"Êv3\x98´¶Õ\x0f×\x80©4°Mè\x8c\x07[\x01¸é\x93|Ø\x86k¦yA,¡,Ö:\x810F\x8el\x97\x9a\x9dÙ¹:%¹¿C7\x93\x11x\x8e[0m" 400 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:56] "[35m[1mGET / HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:57] "GET /?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:57] "GET /?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:58] "GET /?__debugger__=yes&cmd=resource&f=console.png&s=nMrhXcxKifpt2UA5ABtD HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:44:58] "GET /?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.101:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 725-698-322
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:51:44] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:51:45] "GET /static/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:51:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:52:18] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:52:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:52:23] "[32mPOST /login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:52:24] "GET /tasks HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:52:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:52:40] "POST /tasks HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:52:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:53:34] "GET /tasks HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:53:36] "[32mGET /logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:53:36] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:53:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:53:40] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:53:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:54:38] "GET /register HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:54:39] "GET /static/style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:54:49] "GET /login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:54:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:55:21] "GET / HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [14/Oct/2025 22:55:21] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

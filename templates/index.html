@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App - Trang chủ</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="login-container" style="max-width: 800px;">
+        <div class="login-header">
+            <h1>Chào mừng đến với Todo App</h1>
+            <p>Ứng dụng quản lý công việc với bảo mật cao cấp</p>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+            <div class="card">
+                <h3>🔒 Bảo mật Nâng cao</h3>
+                <p>Ứng dụng được bảo vệ với:</p>
+                <ul>
+                    <li>HTTPS mã hóa dữ liệu</li>
+                    <li>CSRF Protection</li>
+                    <li>SQL Injection Prevention</li>
+                    <li>XSS Protection</li>
+                    <li>Password Hashing (bcrypt)</li>
+                    <li>WAF Simulation</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>✨ Tính năng</h3>
+                <p>Quản lý công việc hiệu quả:</p>
+                <ul>
+                    <li>Đăng ký/Đăng nhập an toàn</li>
+                    <li>Thêm/Xóa/Sửa task</li>
+                    <li>Phân quyền user/admin</li>
+                    <li>Logging và giám sát</li>
+                    <li>Deploy trên cloud</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <h2>🌍 Demo Triển khai</h2>
+            <p>Ứng dụng được deploy trên: <strong>Render Cloud</strong></p>
+            <p>URL: <a href="https://your-app.onrender.com" style="color: #667eea;">https://your-app.onrender.com</a></p>
+        </div>
+
+        <div class="footer" style="margin-top: 3rem;">
+            <h3>📸 Ảnh Du lịch</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem;">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=200&h=150&fit=crop" alt="Beach" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=200&h=150&fit=crop" alt="Mountain" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=200&h=150&fit=crop" alt="City" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=200&h=150&fit=crop" alt="Nature" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
